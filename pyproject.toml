@@ -1,0 +1,18 @@
+[project]
+name = "uetassistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "asyncpg>=0.30.0",
+    "asyncssh>=2.21.1",
+    "fastapi[standard]>=0.121.0",
+    "pandas>=2.3.3",
+    "psycopg2>=2.9.11",
+    "pydantic>=2.12.3",
+    "pydantic-settings>=2.11.0",
+    "sqlalchemy>=2.0.44",
+    "sqlmodel>=0.0.27",
+    "sshtunnel>=0.4.0",
+]
